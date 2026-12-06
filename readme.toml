@@ -39,7 +39,7 @@ content = "2024 秋开始，不再教授此门课程。"
 author = { name = "Oliver Wu", link = "https://github.com/OliverWu515", date = "2025-11" }
 
 [[sections]]
-title = "教材与参考书"
+title = "教材和参考书"
 
 [[sections.items]]
 content = """
@@ -49,9 +49,10 @@ content = """
 主要内容：
 
 - 线性空间和线性变换（线性空间的概念，基、坐标与维数，子空间，线性变换的概念及矩阵表示，等价与相似，特征值与特征向量）；
-- lambda 矩阵和 Smith标准型（lambda 矩阵，单位模阵，Smith 标准型的概念与计算，不变因子、行列式因子、初等因子(组)，特征矩阵，特征矩阵相抵与矩阵相似，Jordan 分解定理）；
+- $\\lambda$ 矩阵和 Smith标准型（$\\lambda$ 矩阵，单位模阵，Smith 标准型的概念与计算，不变因子、行列式因子、初等因子(组)，特征矩阵，特征矩阵相抵与矩阵相似，Jordan 分解定理）；
 - 内积（内积与内积空间，Gram 矩阵及其性质，施密特正交化与 QR/UR 分解，酉矩阵与酉相似，正规矩阵与 Hermite 矩阵，奇异值分解）
 """
+author = { name = "Oliver Wu", link = "https://github.com/OliverWu515", date = "2025-11" }
 
 [[sections]]
 title = "关于考试"
@@ -68,3 +69,4 @@ title = "学习建议"
 
 [[sections.items]]
 content = "矩阵分析的许多概念会在实际工程中被大量用到。课堂上的内容实际上非常有限，如有兴趣或需要的同学，可以进一步深化学习线性代数（参看 [控制理论中的代数基础](https://hoa.moe/docs/sophomore-spring/auto2006/)），或是有关数值计算/凸优化/最优控制等进阶应用型知识，感受矩阵分析的威力。"
+author = { name = "Oliver Wu", link = "https://github.com/OliverWu515", date = "2025-11" }
